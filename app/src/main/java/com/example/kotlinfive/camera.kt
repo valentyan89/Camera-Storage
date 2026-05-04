@@ -52,7 +52,8 @@ class CameraLauncher(
                 file
             )
             cameraLauncher.launch(uri)
-        } else {
+        }
+        else {
             permissionLauncher.launch(Manifest.permission.CAMERA)
         }
     }

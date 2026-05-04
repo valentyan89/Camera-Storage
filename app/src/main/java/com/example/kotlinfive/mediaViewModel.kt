@@ -41,7 +41,7 @@ class mediaViewModel : ViewModel() {
                 put(MediaStore.Images.Media.MIME_TYPE, "image/jpeg")
 
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-                    put(MediaStore.Images.Media.RELATIVE_PATH, Environment.DIRECTORY_PICTURES + "/MyGalleryApp")
+                    put(MediaStore.Images.Media.RELATIVE_PATH, Environment.DIRECTORY_PICTURES + "/KotlinFive")
                     put(MediaStore.Images.Media.IS_PENDING, 1)
                 }
             }

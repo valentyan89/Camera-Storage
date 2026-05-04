@@ -49,7 +49,6 @@ fun PhotoScreen(viewModel: mediaViewModel = mediaViewModel()){
         }
     )
 
-
     LaunchedEffect(Unit) { viewModel.loadPhotos(context)}
 
     Scaffold(
@@ -91,7 +90,7 @@ fun EmptyStorageScreen(){
         )
 
         Text(
-            text = "Сделайте первое!",
+            text = "Сделайте первое",
             fontSize = 28.sp,
             color = MaterialTheme.colorScheme.primary
         )
